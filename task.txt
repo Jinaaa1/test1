@@ -1,0 +1,93 @@
+个人作业一（探索式数据分析）
+
+收集数据，并针对所收集数据进行可视探索分析
+需要进行必要的数据处理以及转换（数据科学导论相关知识）
+
+至少分析三个问题，分析过程参考以下链接
+https://observablehq.com/@uwdata/a2-example-movies-data
+
+数据收集主题：
+· 军事情报
+· 国际局势
+· 武器研究
+
+数据处理请参考个人作业一\demo_xxx_track.json
+问题分析请参考个人作业一\data analysis example.pdf
+可使用爬虫或其他形式进行数据收集（文本形式）,并提供数据收集来源，确保数据公开且真实有效
+每人至少选定一个数据主题，并收集100条相关数据，在此基础上进行数据分析
+
+编程语言不限
+基本要求：完成数据收集和探索式可视数据分析任务，提交分析报告
+提交代码+报告
+
+
+个人作业二（人工智能与可视化）
+该部分主要内容为开源可视化或者人工智能代码复现
+需要搜索人工智能驱动数据可视化的论文以及开源代码，并能够用相关开源代码解决实际问题，实验要求如下：
+下载代码并部署代码
+完成至少三个功能性测试（或者三个数据集的测试）
+提交要求：
+代码+实验报告（实验报告需要写配置与实验的过程）
+评判标准：报告+代码
+
+默认仓库（已经有教程）
+· 论文名称：Victor Dibia. Automatic Generation of Visualizations and Infographics with LLMs 
+· 代码：https://github.com/microsoft/lida
+· 实现请参考个人作业二\lida_demo.zip
+其他推荐的开源代码（鼓励在新的仓库探索实验）
+· https://github.com/nyanp/chat2plot
+· https://github.com/thunlp/MatPlotAgent
+
+
+小组作业：创建小组可视化作品（交互式可视化作品）
+在个人作业一所收集处理的数据基础上，选定某一个主题进行交互式可视化创作
+小组作业实验大纲请参考小组作业文件夹中的要求
+
+提交标准：数据+代码+报告
+评奖：优秀作品获得一定的奖励
+重要时间
+· 在第7周到第8周完成组队、选题
+· 第8周组长汇报选题
+· 教学第17-18周，进行作品展示
+基本要求：
+· 4-5人一组，选出组长以及题目
+· 提交代码+数据+报告+演示视频
+· 需要至少提供两种交互技术
+· 编程语言不限制（推荐D3、Echarts）
+
+
+评分标准
+个人作业（40分）：
+· 报告质量
+· 作业完成度
+· 提交时间
+小组作业（60分）
+· 报告质量、代码质量、视频录制（30分）
+    报告需写成员分工，所占工作量比例，无小组详细分工的，整体作业质量降低。
+演示质量：
+· 可视化展示（15分）
+· 亮点部分（15分）
+
+
+参考资料
+  个人作业一
+	· data analysis example.pdf（问题分析参考）
+	· demo_xxx_track.json（数据处理参考）
+  个人作业二
+	· lida_demo.zip（lida项目参考）
+
+  小组作业
+	· 小组作业大纲-2026.docx（小组作业实验大纲）
+	· Agent-main.zip（项目源代码参考）
+
+https://github.com/Shao-Kui/D3.js-Demos
+https://github.com/BIT-DataLab/Edit-Banana
+https://github.com/HKUSTDial
+https://github.com/HKUSTDial/DeepEar
+https://github.com/HKUSTDial/ChartMark
+https://github.com/HKUSTDial/ChartInsights
+https://github.com/HKUSTDial/HAIChart
+
+
+
+
